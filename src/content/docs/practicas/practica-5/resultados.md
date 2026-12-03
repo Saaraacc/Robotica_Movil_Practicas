@@ -31,7 +31,7 @@ El robot recorre todo el almacén, el mapa sale limpio con las paredes rectas y 
 
 videooooo
 
-fotoooooooo
+<img width="464" height="404" alt="image" src="https://github.com/user-attachments/assets/e9b8c9f0-41e4-49ea-8bde-5ddbb8410504" />
 
 *Mapa final del almacén pequeño sin ruido.*
 
@@ -41,7 +41,7 @@ Se reconoce perfectamente el almacén, pero el mapa sale ligeramente torcido, la
 
 videooooooo
 
-fotoooooo
+<img width="486" height="397" alt="image" src="https://github.com/user-attachments/assets/36299971-b36d-43ce-ba9f-83f0e0ec6ee3" />
 
 *Mapa final del almacén pequeño con ruido medio.*
 
@@ -51,7 +51,7 @@ El mapa sale girado y con partes repetidas, porque el robot se equivoca al calcu
 
 videooooo
 
-fotooo
+<img width="500" height="458" alt="image" src="https://github.com/user-attachments/assets/34b777d5-7b27-4d55-867a-55a30385deb9" />
 
 *Mapa final del almacén pequeño con ruido alto.*
 
@@ -61,7 +61,7 @@ Vídeo en cámara rápida (la exploración duró 32 minutos). El almacén se rec
 
 videooooo
 
-fotoooo
+<img width="574" height="865" alt="image" src="https://github.com/user-attachments/assets/e1b43133-ef66-4035-9e35-addf71b7ceab" />
 
 *Mapa final del almacén grande con ruido bajo.*
 
@@ -71,7 +71,7 @@ Vídeo en cámara rápida (la exploración duró 26 minutos). El almacén se sig
 
 videooooooo
 
-fotooooo
+<img width="630" height="864" alt="image" src="https://github.com/user-attachments/assets/96edd772-9228-4d9a-b64c-cb53c419005a" />
 
 *Mapa final del almacén grande con ruido medio.*
 
@@ -81,6 +81,6 @@ Vídeo en cámara rápida (la exploración duró 18 minutos). El mapa sale tan g
 
 videooooo
 
-fotooooo
+<img width="668" height="863" alt="image" src="https://github.com/user-attachments/assets/856d1d92-9f6c-40bc-9ecc-cc9542e1b600" />
 
 *Mapa final del almacén grande con ruido alto.*
