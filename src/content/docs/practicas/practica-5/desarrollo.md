@@ -17,7 +17,7 @@ En cada iteración el robot lee los sensores, actualiza el mapa si se ha movido 
 
 El robot solo cuenta con la odometría (`HAL.getOdom()`), que da su posición y orientación aunque va acumulando error, y con un láser de 360 rayos, uno por grado. En la interfaz el mapa se pinta: blanco para lo libre, negro para lo ocupado y gris para lo que aún no se conoce.
 
-fotoooooooooo
+<img width="800" height="639" alt="image" src="https://github.com/user-attachments/assets/2e86e490-d2a8-4fe9-8819-4ba6d3d4bd3f" />
 
 *Vista general: a la iquierda el plan del mapa, a la derecha el mapa que va construyendo y abajo el robot Gazebo moviéndose. Lo gris es lo que todavía no ha visto.*
 
@@ -27,9 +27,9 @@ fotoooooooooo
 
 El mapa es una rejilla de 970 × 1500 celdas de 4,25 cm cada una. En cada celda no se guarda si está libre u ocupada, sino la probabilidad de que esté ocupada, en forma de log-odds: l = log(p / (1 − p)). Si l vale 0 la celda es desconocida (p = 0,5), si es positivo probablemente está ocupada y si es negativo probablemente está libre. Así, la regla de Bayes se queda en una suma muy sencilla donde cada lectura nueva se añade al valor acumulado de la celda.
 
-fotoooooo 1
- 
-fotooooooo 2
+<img width="796" height="631" alt="evol_mapa" src="https://github.com/user-attachments/assets/5f71efec-836c-4ede-bea7-184d2ceb58f0" />
+
+<img width="750" height="633" alt="evol_2" src="https://github.com/user-attachments/assets/4f204893-70cb-4a2f-aaf0-fcaa2f8c6619" />
 
 *Evolución del mapa: al principio casi todo es gris y, a medida que el robot recorre el almacén, aparecen las paredes (negro) y las zonas libres (blanco).*
 
@@ -37,7 +37,7 @@ fotooooooo 2
 
 La exploración es una máquina de estados sencilla. En `AVANZAR` el robot va recto, en `GIRAR` gira sobre sí mismo hasta el nuevo rumbo y en `RETROCEDER` da marcha atrás 35 cm si se ha atascado.
 
-fotooooooo
+<img width="941" height="527" alt="MaquinaEstados" src="https://github.com/user-attachments/assets/bd3ff5b5-b166-471c-a5b6-dd8044805f1c" />
 
 *Máquina de estados de la exploración: El robot empieza avanzando. Gira cuando tiene un obstáculo delante o encuentra un pasillo, y retrocede si se atasca. Después de retroceder siempre gira, y cuando llega al nuevo rumbo vuelve a avanzar.*
 
