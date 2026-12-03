@@ -29,7 +29,7 @@ El mapa del almacén pequeño sin ruido queda completo en unos 3 minutos.
 
 El robot recorre todo el almacén, el mapa sale limpio con las paredes rectas y todas las estanterías en su sitio.
 
-https://github.com/user-attachments/assets/b3c5958a-1e22-4046-b266-92544d2c64dd
+<video controls width="100%" src="https://github.com/user-attachments/assets/b3c5958a-1e22-4046-b266-92544d2c64dd"></video>
 
 <img width="464" height="404" alt="image" src="https://github.com/user-attachments/assets/e9b8c9f0-41e4-49ea-8bde-5ddbb8410504" />
 
@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/b3c5958a-1e22-4046-b266-92544d2c64dd
 
 Se reconoce perfectamente el almacén, pero el mapa sale ligeramente torcido, las paredes no son del todo rectas ni paralelas y alguna estantería aparece con una línea doble. Es el error de la odometría, que se va acumulando mientras el robot recorre el almacén.
 
-https://github.com/user-attachments/assets/ff691b71-cdbd-4f4b-8f89-820826488cfe
+<video controls width="100%" src="https://github.com/user-attachments/assets/ff691b71-cdbd-4f4b-8f89-820826488cfe"></video>
 
 <img width="486" height="397" alt="image" src="https://github.com/user-attachments/assets/36299971-b36d-43ce-ba9f-83f0e0ec6ee3" />
 
@@ -49,7 +49,7 @@ https://github.com/user-attachments/assets/ff691b71-cdbd-4f4b-8f89-820826488cfe
 
 El mapa sale girado y con partes repetidas, porque el robot se equivoca al calcular hacia dónde mira.
 
-https://github.com/user-attachments/assets/01228bf4-2d54-46a9-baea-f3505b62a15d
+<video controls width="100%" src="https://github.com/user-attachments/assets/01228bf4-2d54-46a9-baea-f3505b62a15d"></video>
 
 <img width="500" height="458" alt="image" src="https://github.com/user-attachments/assets/34b777d5-7b27-4d55-867a-55a30385deb9" />
 
@@ -59,7 +59,7 @@ https://github.com/user-attachments/assets/01228bf4-2d54-46a9-baea-f3505b62a15d
 
 Vídeo en cámara rápida (la exploración duró 32 minutos). El almacén se reconoce bien, aunque algunas paredes salen dobles.
 
-https://github.com/user-attachments/assets/ccc32722-c218-493e-9b64-2df607fb73c9
+<video controls width="100%" src="https://github.com/user-attachments/assets/ccc32722-c218-493e-9b64-2df607fb73c9"></video>
 
 <img width="574" height="865" alt="image" src="https://github.com/user-attachments/assets/e1b43133-ef66-4035-9e35-addf71b7ceab" />
 
@@ -69,7 +69,7 @@ https://github.com/user-attachments/assets/ccc32722-c218-493e-9b64-2df607fb73c9
 
 Vídeo en cámara rápida (la exploración duró 26 minutos). El almacén se sigue reconociendo, pero el mapa sale más torcido.
 
-https://github.com/user-attachments/assets/365161a6-0ece-4036-92d8-99b2c384d587
+<video controls width="100%" src="https://github.com/user-attachments/assets/365161a6-0ece-4036-92d8-99b2c384d587"></video>
 
 <img width="630" height="864" alt="image" src="https://github.com/user-attachments/assets/96edd772-9228-4d9a-b64c-cb53c419005a" />
 
@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/365161a6-0ece-4036-92d8-99b2c384d587
 
 Vídeo en cámara rápida (la exploración duró 18 minutos). El mapa sale tan girado que el almacén ya no se reconoce, solo trozos sueltos.
 
-https://github.com/user-attachments/assets/657e1252-9b43-4a77-bf7b-9b9cb54ea9c4
+<video controls width="100%" src="https://github.com/user-attachments/assets/657e1252-9b43-4a77-bf7b-9b9cb54ea9c4"></video>
 
 <img width="668" height="863" alt="image" src="https://github.com/user-attachments/assets/856d1d92-9f6c-40bc-9ecc-cc9542e1b600" />
 
