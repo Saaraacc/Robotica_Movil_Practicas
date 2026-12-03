@@ -25,7 +25,7 @@ Y los de la exploración:
 
 El mapa del almacén pequeño sin ruido queda completo en unos 3 minutos.
 
-### Almacén pequeño sin ruido (SmallLaserMappingWareHouse)
+### Almacén pequeño sin ruido (SmallLaserMappingWarehouse)
 
 El robot recorre todo el almacén, el mapa sale limpio con las paredes rectas y todas las estanterías en su sitio.
 
