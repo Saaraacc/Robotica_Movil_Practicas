@@ -51,6 +51,11 @@ export default defineConfig({
           collapsed: true,
           autogenerate: { directory: 'practicas/practica-4' },
         },
+        {
+          label: 'Práctica 5 · Laser Mapping',
+          collapsed: true,
+          autogenerate: { directory: 'practicas/practica-5' },
+        },
         { label: 'Bibliografía', slug: 'bibliografia' },
       ],
     }),
