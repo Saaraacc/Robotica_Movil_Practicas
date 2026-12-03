@@ -47,7 +47,7 @@ Para elegir hacia dónde girar valora la izquierda, la derecha y la media vuelta
 
 Además, mientras avanza, cada metro mira a los lados. Si encuentra un pasillo despejado de más de 3,5 m con zona gris al fondo, gira y se mete por él (en la consola aparece `PASILLO`). Así consigue entrar entre las estanterías.
 
-fotooooooooo
+<img width="825" height="961" alt="image" src="https://github.com/user-attachments/assets/06852450-84c9-40bc-9f53-8de7dc471937" />
 
 *El robot detecta un pasillo sin explorar a su lado y gira para entrar en él.*
 
