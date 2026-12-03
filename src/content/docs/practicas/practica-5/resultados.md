@@ -35,7 +35,7 @@ El robot recorre todo el almacén, el mapa sale limpio con las paredes rectas y 
 
 *Mapa final del almacén pequeño sin ruido.*
 
-### Almacén pequeño con ruido medio (SmallLaserMapingWarehouseMediumNoise)
+### Almacén pequeño con ruido medio (SmallLaserMappingWarehouseMediumNoise)
 
 Se reconoce perfectamente el almacén, pero el mapa sale ligeramente torcido, las paredes no son del todo rectas ni paralelas y alguna estantería aparece con una línea doble. Es el error de la odometría, que se va acumulando mientras el robot recorre el almacén.
 
