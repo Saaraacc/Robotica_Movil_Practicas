@@ -19,7 +19,7 @@ El robot solo cuenta con la odometría (`HAL.getOdom()`), que da su posición y 
 
 <img width="800" height="639" alt="image" src="https://github.com/user-attachments/assets/2e86e490-d2a8-4fe9-8819-4ba6d3d4bd3f" />
 
-*Vista general: a la iquierda el plan del mapa, a la derecha el mapa que va construyendo y abajo el robot Gazebo moviéndose. Lo gris es lo que todavía no ha visto.*
+*Vista general: a la izquierda el plan del mapa, a la derecha el mapa que va construyendo y abajo el robot Gazebo moviéndose. Lo gris es lo que todavía no ha visto.*
 
 ## Lógica y Decisiones
 
@@ -43,7 +43,7 @@ La exploración es una máquina de estados sencilla. En `AVANZAR` el robot va re
 
 Para saber si hay sitio delante miro la franja que va a barrer el robot (su ancho más un margen). Si hay algo a menos de 0,8 m en esa franja, decide girar.
 
-Para elegir hacia dónde girar valora la izquierda, la derecha y la media vuelta, y se queda con la dirección libre que tenga más zona gris en el mapa y más casillas por las que todavía no ha pasado (apunta su recorrido en una cuadrícula de 1 m). En el caso de la media vuelta, solo la elige si no hay nada mejor. De esta froma conseguimos que el robot siempre se dirija hacia lo que no ha explorado.
+Para elegir hacia dónde girar valora la izquierda, la derecha y la media vuelta, y se queda con la dirección libre que tenga más zona gris en el mapa y más casillas por las que todavía no ha pasado (apunta su recorrido en una cuadrícula de 1 m). En el caso de la media vuelta, solo la elige si no hay nada mejor. De esta forma conseguimos que el robot siempre se dirija hacia lo que no ha explorado.
 
 Además, mientras avanza, cada metro mira a los lados. Si encuentra un pasillo despejado de más de 3,5 m con zona gris al fondo, gira y se mete por él (en la consola aparece `PASILLO`). Así consigue entrar entre las estanterías.
 
