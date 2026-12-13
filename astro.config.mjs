@@ -56,6 +56,11 @@ export default defineConfig({
           collapsed: true,
           autogenerate: { directory: 'practicas/practica-5' },
         },
+        {
+          label: 'Práctica 6 · MonteCarlo laser-based robot localization',
+          collapsed: true,
+          autogenerate: { directory: 'practicas/practica-6' },
+        },
         { label: 'Bibliografía', slug: 'bibliografia' },
       ],
     }),
