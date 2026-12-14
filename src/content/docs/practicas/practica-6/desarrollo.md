@@ -15,7 +15,7 @@ En cada iteración el robot se mueve y las partículas hacen el mismo movimiento
 
 El robot solo cuenta con la odometría (`HAL.getOdom()`), que acumula error, y con un láser de 180 rayos. En la interfaz las partículas se pintan en azul, la posición estimada con una flecha verde y la real con una roja.
 
-fotoooooo inicio
+<img width="693" height="906" alt="inicio" src="https://github.com/user-attachments/assets/4617ba54-7180-4f36-87d6-9bc4db7649a0" />
 
 *Al empezar, las partículas están repartidas al azar por todo el suelo libre de la casa: el robot todavía no sabe dónde está.*
 
@@ -33,7 +33,7 @@ En cada iteración calculo con la odometría cuánto ha avanzado y cuánto ha gi
 
 Al principio y para hacer la prueba, puse solo 4 partículas en la posición real del robot mirando al norte, sur, este y oeste.
 
-fotoooooooo
+<img width="322" height="434" alt="4_particulas" src="https://github.com/user-attachments/assets/edb9d400-d7bd-41c2-87b4-d56b2232676c" />
 
 *Prueba del modelo de movimiento: la partícula con la orientación correcta (flecha verde) va pegada al robot, y las otras tres hacen el mismo recorrido pero girado.*
 
@@ -41,7 +41,7 @@ fotoooooooo
 
 Para dar peso a una partícula comparo 9 rayos (uno cada 20°) de su láser teórico con los mismos rayos del láser real. Hago la media de las diferencias y el peso es `e^(−error / 0,5)`, si se parecen mucho el peso es cercano a 1 y si no, cercano a 0.
 
-fotooooooo
+<img width="322" height="434" alt="modelo_pesos" src="https://github.com/user-attachments/assets/1f598be3-a2f8-4710-aada-d4098403f9de" />
 
 *Pesos de las 4 partículas de prueba: la que está en la posición correcta tiene un peso unas 10 veces mayor que las demás.*
 
