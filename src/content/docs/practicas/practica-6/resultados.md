@@ -21,7 +21,7 @@ Los parámetros finales del filtro de partículas son:
 
 Las partículas empiezan repartidas por todo el suelo libre de la casa, se agrupan en pocos sitios y terminan todas encima del robot. A partir de ahí la flecha verde (estimada) va pegada a la roja (real) mientras el robot recorre la casa.
 
-videooooooooo ejec completa
+<video controls width="100%" src="https://github.com/user-attachments/assets/7a61dc38-7b48-4ca2-a24e-920b3d1a7e7f"></video>
 
 ### Varias hipótesis a la vez
 
@@ -51,7 +51,7 @@ Mientras está perdido usa 500 partículas y, en cuanto se localiza, baja a 100,
 
 Si en el sorteo inicial ninguna partícula cae cerca del robot, se agrupan en un sitio equivocado. Al seguir moviéndose, ese grupo deja de encajar con el láser, la población degenera y se reinicia al azar. En el segundo intento encuentra la posición correcta.
 
-videooo
+<video controls width="100%" src="https://github.com/user-attachments/assets/325a5269-6625-438b-be7a-daffc635e3ab"></video>
 
 <img width="693" height="906" alt="nube_equivocada" src="https://github.com/user-attachments/assets/24b63b35-de9a-4f9e-bf4c-88f0a3bf3d6a" />
 
