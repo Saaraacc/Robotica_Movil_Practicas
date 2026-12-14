@@ -27,7 +27,7 @@ videooooooooo ejec completa
 
 Al principio varias zonas de la casa se parecen entre sí, así que quedan varios grupos de partículas. Cada uno es una posible posición del robot, y se mantienen hasta que el movimiento aporta información suficiente para descartarlos.
 
-fotoooooo
+<img width="693" height="906" alt="varios_grupos" src="https://github.com/user-attachments/assets/f7c7d27f-7580-4e44-bb60-256450ddd8cf" />
 
 *Varios grupos de partículas en zonas parecidas de la casa.*
 
@@ -35,7 +35,7 @@ fotoooooo
 
 Los grupos que no encajan con el láser desaparecen en la ruleta hasta que solo queda uno, encima del robot real.
 
-fotoooooooo
+<img width="693" height="906" alt="agrupadas" src="https://github.com/user-attachments/assets/c5718cf4-5ef2-48c3-9b9d-031567ea58ab" />
 
 *Todas las partículas agrupadas encima del robot: la posición estimada coincide con la real.*
 
@@ -43,7 +43,7 @@ fotoooooooo
 
 Mientras está perdido usa 500 partículas y, en cuanto se localiza, baja a 100, por lo que cada actualización es unas 5 veces más rápida y el robot se mueve con más fluidez.
 
-fotoooooooo
+<img width="693" height="906" alt="cambio500_100" src="https://github.com/user-attachments/assets/e41d0ae6-45c5-42e7-a961-97c0b5828d07" />
 
 *Cambio de 500 a 100 partículas en la consola al quedar localizado.*
 
@@ -51,8 +51,8 @@ fotoooooooo
 
 Si en el sorteo inicial ninguna partícula cae cerca del robot, se agrupan en un sitio equivocado. Al seguir moviéndose, ese grupo deja de encajar con el láser, la población degenera y se reinicia al azar. En el segundo intento encuentra la posición correcta.
 
-videooooooo
+videooo
 
-fotoooooooo
+<img width="693" height="906" alt="nube_equivocada" src="https://github.com/user-attachments/assets/24b63b35-de9a-4f9e-bf4c-88f0a3bf3d6a" />
 
 *Las partículas agrupadas en una habitación equivocada justo antes de reiniciarse.*
