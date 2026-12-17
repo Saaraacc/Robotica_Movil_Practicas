@@ -1,3 +1,4 @@
+
 ---
 title: Resultados
 description: Análisis final.
@@ -61,4 +62,4 @@ Si en el sorteo inicial ninguna partícula cae cerca del robot, se agrupan en un
 
 Para comprobar si el algoritmo se recupera de errores, una vez localizado muevo el robot a mano a otra zona de la casa (problema del secuestro). Las partículas siguen en la posición antigua, así que dejan de encajar con lo que ve el láser y su peso cae. La población degenera, se reinicia al azar por toda la casa y el robot vuelve a localizarse en su nueva posición.
 
-videoooooo
+<video controls width="100%" src="https://github.com/user-attachments/assets/46e24101-2596-4c94-9540-1a224fa2cd85"></video>
