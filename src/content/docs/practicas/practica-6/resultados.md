@@ -56,3 +56,9 @@ Si en el sorteo inicial ninguna partícula cae cerca del robot, se agrupan en un
 <img width="693" height="906" alt="nube_equivocada" src="https://github.com/user-attachments/assets/24b63b35-de9a-4f9e-bf4c-88f0a3bf3d6a" />
 
 *Las partículas agrupadas en una habitación equivocada justo antes de reiniciarse.*
+
+### Secuestro del robot
+
+Para comprobar si el algoritmo se recupera de errores, una vez localizado muevo el robot a mano a otra zona de la casa (problema del secuestro). Las partículas siguen en la posición antigua, así que dejan de encajar con lo que ve el láser y su peso cae. La población degenera, se reinicia al azar por toda la casa y el robot vuelve a localizarse en su nueva posición.
+
+videoooooo
